@@ -1,0 +1,12 @@
+Fictional test data. No real patient.
+
+Paciente: Mariana Souza de Almeida
+Data de nascimento: 14/03/1978
+CPF: 529.982.247-25
+CNS: 700000000000005
+Prontuário nº 004512
+Telefone: (11) 98765-4321
+E-mail: mariana.almeida@example.com
+
+Encaminho a paciente para avaliação cardiológica por dispneia aos esforços
+há três meses. Em uso de losartana 50 mg. PA 150/95 em 12/11/2026.
